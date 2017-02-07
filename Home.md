@@ -1,0 +1,1 @@
+This repository implements the bank server communication via EBICS. The current version is EBICS 2.5. For further information visit the EBICS website: (http://www.ebics.org/home-page/)[http://www.ebics.org/home-page/]
